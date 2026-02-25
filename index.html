@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psd to Html</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <div class="logo">PraRoz</div>
+
+        <!-- Hamburger -->
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+
+        <nav id="nav-menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Service</a>
+            <a href="#">Design</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" placeholder="Type to Search">
+            <button class="search-btn">Search</button>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-content">
+
+        <div class="content">
+            <h1>
+                Web Design & <br>
+                <span>Development</span><br>
+                Course
+            </h1>
+
+            <p>
+                Build modern, responsive and professional websites 
+                using HTML, CSS and advanced UI techniques.
+            </p>
+
+            <button class="join-btn">JOIN US</button>
+        </div>
+
+        <div class="login-box">
+            <h2>Login Here</h2>
+            <input type="email" placeholder="Enter Email Here">
+            <input type="password" placeholder="Enter Password Here">
+            <button class="login-btn">Login</button>
+        </div>
+
+    </div>
+</section>
+
+<script>
+    const toggle = document.getElementById("menu-toggle");
+    const nav = document.getElementById("nav-menu");
+
+    toggle.addEventListener("click", () => {
+        nav.classList.toggle("active");
+    });
+</script>
+
+</body>
+</html>
